@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Cormorant+Unicase:wght@300;400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Jersey+10&family=Jersey+10+Charted&display=swap');
+body {
+ 
+}
+
+
+header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 60px;
+  z-index: 10;
+  border-top: 1px solid white;
+  margin-top: 30px;
+  border-bottom: 1px solid white;
+
+}
+
+
+.dest-yni {
+  display: flex;
+  gap: 30px;
+  width: 10%;
+}
+
+.nav-left,
+.nav-right {
+  display: flex;
+  gap: 30px;
+  width: 10%;
+}
+
+.nav-right {
+  justify-content: flex-end;
+}
+
+.nav-final {
+  display: flex;
+  gap: 30px;
+  width: 10%;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+header a:hover {
+  opacity: 0.7;
+}
+
+
+.logo {
+  height: 42px;
+  width: auto;
+}
+
+
+.banner {
+  position: relative;
+  height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.2),
+      rgba(0, 0, 0, 0.2)),
+    url("https://wanderland.qodeinteractive.com/wp-content/uploads/2019/11/h1-rev-slide1-bckg.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  overflow: hidden;
+}
+
+
+.banner-texto {
+  max-width: 750px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  padding: 20px;
+
+}
+.crimson-text-regular {
+  font-family: "Crimson Text", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.banner-texto h5 {
+  font-family: "Crimson Text", serif;
+  font-size: 13px;
+  letter-spacing: 3px;
+  font-weight: 400;
+}
+
+.banner-texto h1 {
+   
+  font-size: 78px;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.banner-texto p {
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+
+.banner-texto button {
+  padding: 14px 40px;
+  border: 1px solid rgba(255, 255, 255, 0);
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  background: rgba(49, 107, 59, 0.897);
+
+}
+
+.tinta-branca {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+
+}
+
+.meio {
+  height: 30vh;
+  display: flex;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+
+}
+
+.container-cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+   
+}
+.container-cards h3{
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+.card{
+
+}
+
+.card img{
+width:auto;
+height: 50vh;
+}
+
+
+.card p{
+   font-size: 15px;
+  line-height: 1.8;
+  max-width: 600px;
+}
