@@ -4,12 +4,12 @@
   box-sizing: border-box;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Cormorant+Unicase:wght@300;400;500;600;700&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Jersey+10&family=Jersey+10+Charted&display=swap');
-body {
- 
+.oswald-font> {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
 }
-
-
 header {
   position: absolute;
   top: 0;
@@ -25,31 +25,25 @@ header {
   border-bottom: 1px solid white;
 
 }
-
-
 .dest-yni {
   display: flex;
   gap: 30px;
   width: 10%;
 }
-
 .nav-left,
 .nav-right {
   display: flex;
   gap: 30px;
   width: 10%;
 }
-
 .nav-right {
   justify-content: flex-end;
 }
-
 .nav-final {
   display: flex;
   gap: 30px;
   width: 10%;
 }
-
 header a {
   color: white;
   text-decoration: none;
@@ -57,18 +51,13 @@ header a {
   letter-spacing: 1px;
   transition: 0.3s;
 }
-
 header a:hover {
   opacity: 0.7;
 }
-
-
 .logo {
   height: 42px;
   width: auto;
 }
-
-
 .banner {
   position: relative;
   height: 100vh;
@@ -85,8 +74,6 @@ header a:hover {
   color: white;
   overflow: hidden;
 }
-
-
 .banner-texto {
   max-width: 750px;
   display: flex;
@@ -94,35 +81,29 @@ header a:hover {
   align-items: center;
   gap: 25px;
   padding: 20px;
-
 }
 .crimson-text-regular {
   font-family: "Crimson Text", serif;
   font-weight: 400;
   font-style: normal;
 }
-
 .banner-texto h5 {
   font-family: "Crimson Text", serif;
   font-size: 13px;
   letter-spacing: 3px;
   font-weight: 400;
 }
-
 .banner-texto h1 {
    
   font-size: 78px;
   font-weight: 400;
   line-height: 1.1;
 }
-
 .banner-texto p {
   font-size: 15px;
   line-height: 1.8;
   max-width: 600px;
 }
-
-
 .banner-texto button {
   padding: 14px 40px;
   border: 1px solid rgba(255, 255, 255, 0);
@@ -130,17 +111,13 @@ header a:hover {
   font-size: 14px;
   cursor: pointer;
   background: rgba(49, 107, 59, 0.897);
-
 }
-
 .tinta-branca {
   position: absolute;
   bottom: 0;
   left: 0;
   width: 100%;
-
 }
-
 .meio {
   height: 30vh;
   display: flex;
@@ -148,33 +125,230 @@ header a:hover {
   justify-content: center;
   align-items: center;
   gap: 40px;
-
+}
+blog-title {
+width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 80px 20px 40px;
 }
 
-.container-cards{
-    display: flex;
+.blog-title h5 {
+  font-family: "Crimson Text", serif;
+  font-size: 18px;
+  font-style: italic;
+  color: #666;
+  text-align: center;
+  margin-bottom: 15px;
+  width: 100%;
+}
+.blog-title h1 {
+ font-size: 60px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.blog-title h1 span {
+  background: #e9e6d9;
+  padding: 15px;
+  margin-left: 10px;
+  color: #4a6b4a;
+}
+.posts {
+  padding: 100px 0;
+}
+.post-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  max-width: 1100px;
+  margin: 0 auto 80px auto;
+}
+.post-row.reverse {
+  flex-direction: row-reverse;
+}
+.post-img {
+  flex: 1;
+}
+.post-img img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.post-text {
+  flex: 1;
+   font-family: "Crimson Text", serif;
+}
+.post-text h5 {
+ font-family: "Crimson Text", serif;
+  font-size: 18px;
+  font-style: italic;
+  color: #777;
+}
+.post-text h1 {
+  font-family: "Crimson Text", serif;
+  font-size: 28px;
+  line-height: 1.2;
+}
+.post-text p {
+ font-family: "Crimson Text", serif;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666;
+}
+.post-text a {
+  font-family: "Crimson Text", serif;
+  text-decoration: none;
+  color: black;
+  letter-spacing: 1px;
+  font-size: 14px;
+}
+.painel {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+.bg-painel {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.painel-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 50px;
+}
+.painel-img img {
+  width: 650px;
+}
+.painel-text {
+  max-width: 500px;
+  color: rgb(0, 0, 0);
+}
+.painel-text h5 {
+  font-family: "Crimson Text", serif;
+  font-size: 13px;
+  font-style: italic;
+  margin-bottom: 15px;
+}
+.painel-text h1 {
+  font-family: "Archivo Black", sans-serif;
+  font-size: 35px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+.painel-text p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.painel-text h1 span {
+  background: #e9e6d9;
+  margin-left: 10px;
+  color: #4a6b4a;
+}
+.featured-blog-posts {
+  padding: 100px 40px;
+}
+.featured-blog-title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+.featured-blog-title h1 {
+  font-size: 40px;
+  font-family: "Archivo Black", sans-serif;
+}
+.featured-blog-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.featured-blog-card {
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  overflow: hidden;
+}
+.featured-blog-card img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+.featured-blog-card:hover img {
+  transform: scale(1.05);
+}
+.featured-blog-text {
+  padding-top: 20px;
+}
+.featured-blog-text h5 {
+  font-family: "Crimson Text", serif;
+  font-size: 14px;
+  font-style: italic;
+  color: #777;
+  margin-bottom: 5px;
+}
+.featured-blog-text h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #111;
+}
+.menu-mobile {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+@media (max-width: 900px) {
+  header {
+    background: white;
+    margin-top: 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+  }
+  header a {
+    color: black;
+  }
+  .logo {
+    filter: brightness(0);
+  }
+  .banner-texto h1 {
+    font-size: 42px;
+  }
+  .banner-texto p {
+    font-size: 14px;
+  }
+  .meio {
     flex-wrap: wrap;
-    justify-content: center;
-   
-}
-.container-cards h3{
-  font-size: 15px;
-  line-height: 1.8;
-  max-width: 600px;
-}
-
-.card{
-
-}
-
-.card img{
-width:auto;
-height: 50vh;
-}
-
-
-.card p{
-   font-size: 15px;
-  line-height: 1.8;
-  max-width: 600px;
+    gap: 20px;
+    padding: 20px;
+  }
+  .post-row {
+    flex-direction: column;
+  }
+  .post-row.reverse {
+    flex-direction: column;
+  }
+  .featured-blog-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .painel-content {
+    flex-direction: column;
+    text-align: center;
+  }
 }
